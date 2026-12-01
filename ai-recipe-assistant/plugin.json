@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-recipe-assistant",
+  "version": "1.0.0",
+  "description": "Beginner-friendly recipes and personalized cooking guidance in English.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AI Recipe Assistant",
+        "shortDescription": "Step-by-step cooking guidance",
+        "longDescription": "Create beginner-friendly recipes tailored to ingredients, dietary needs, serving sizes, equipment, and time.",
+        "category": "Other",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Teach me how to make lentil soup.",
+          "What can I cook with eggs and potatoes?",
+          "Suggest a quick dairy-free dinner."
+        ],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}
